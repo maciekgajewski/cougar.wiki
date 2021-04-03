@@ -1,1 +1,3 @@
-Welcome to the cougar wiki!
+# Content
+
+[[Cougar introduction]]
